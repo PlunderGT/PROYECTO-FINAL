@@ -1,0 +1,52 @@
+# ============================================================
+#  DataOps Control Center — Dependencias Python
+# ============================================================
+
+# Framework y servidor
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+
+# Base de datos
+sqlalchemy==2.0.30
+asyncpg==0.29.0           # Driver async para PostgreSQL
+alembic==1.13.1           # Migraciones
+
+# Validación y schemas
+pydantic==2.7.1
+pydantic-settings==2.2.1  # Para leer variables de entorno
+
+# Cifrado de contraseñas (credenciales de conexiones)
+cryptography==42.0.7
+passlib[bcrypt]==1.7.4
+
+# Cache Redis
+redis==5.0.4
+
+# Jobs planificados (health check cada 60s)
+apscheduler==3.10.4
+
+# Conectores a múltiples motores de BD
+psycopg2-binary==2.9.9    # PostgreSQL
+pyodbc==5.1.0             # SQL Server
+cx_Oracle==8.3.0          # Oracle (requiere Oracle Instant Client)
+
+# Cloud: backup a AWS S3
+boto3==1.34.84
+
+# Cloud: backup a Azure Blob Storage
+azure-storage-blob==12.19.1
+
+# Métricas Prometheus
+prometheus-fastapi-instrumentator==7.0.0
+prometheus-client==0.20.0
+
+# Autenticación JWT
+python-jose[cryptography]==3.3.0
+python-multipart==0.0.9
+
+# HTTP cliente (para health checks externos)
+httpx==0.27.0
+
+# Utilidades
+python-dotenv==1.0.1
+tenacity==8.2.3           # Reintentos automáticos

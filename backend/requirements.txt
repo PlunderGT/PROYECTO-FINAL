@@ -1,0 +1,46 @@
+# Framework principal
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+
+# Base de datos
+sqlalchemy==2.0.30
+asyncpg==0.29.0
+alembic==1.13.1
+
+# Validación
+pydantic==2.7.1
+pydantic-settings==2.3.0
+
+# Autenticación JWT
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.9
+
+# Redis (Módulo 7)
+redis==5.0.4
+
+# Jobs planificados (health check cada 60s)
+apscheduler==3.10.4
+
+# Conectores BD monitoreadas
+psycopg2-binary==2.9.9
+pyodbc==5.1.0
+
+# Nube — Backups (Módulo 5)
+boto3==1.34.114
+azure-storage-blob==12.20.0
+
+# Prometheus (Módulo 8)
+prometheus-client==0.20.0
+
+# Alertas por correo (Módulo 9)
+aiosmtplib==3.0.1
+
+# Utilidades
+python-dotenv==1.0.1
+httpx==0.27.0
+cryptography==42.0.7
+
+# Testing
+pytest==8.2.0
+pytest-asyncio==0.23.7
